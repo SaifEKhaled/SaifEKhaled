@@ -4,7 +4,7 @@
 
 MSc student in **High Performance Computing Engineering @ Politecnico di Milano**.
 
-I build systems at the intersection of **data engineering and high-performance computing** — from distributed data pipelines and streaming systems to parallel scientific applications.
+I build systems at the intersection of **data engineering and high-performance computing** — from distributed data pipelines and streaming systems to numerical and parallel scientific applications.
 
 Currently interested in **distributed systems, scalable data processing, numerical computing, and performance optimization**.
 
@@ -64,13 +64,25 @@ Production-style analytics engineering pipeline built around synthetic Italian e
 
 ### AstraLog-HPC
 
-**Python · Kafka · SLURM · Singularity · Docker**
+**Python · Apache Kafka · SLURM · Singularity/Apptainer · Docker**
 
 Distributed satellite telemetry processing system designed for HPC environments.
 
 Streaming ingestion → parallel analyzers → priority-based alarm processing → HPC deployment.
 
+**Deployed and tested on the CINECA Galileo100 supercomputer using SLURM.**
+
 [Repository](https://github.com/SaifEKhaled/AstraLog-HPC)
+
+---
+
+### Numerical Methods for PDEs
+
+**Numerical Computing · PDEs · Scientific Computing**
+
+Computational work focused on numerical methods for solving and analyzing partial differential equations, with emphasis on accuracy, stability, and computational performance.
+
+[Repository](YOUR_NMPDE_REPOSITORY_LINK)
 
 ---
 
@@ -86,15 +98,13 @@ Parallel finite-element solver for the **2D acoustic wave equation** with multip
 
 ---
 
-### Infrastructure Resilience & Weather Analysis
+## `PUBLICATION`
 
-**Python · SQL · ML · Geospatial Data**
+**Assessing the Impact of Extreme Weather on Infrastructure Resilience**
 
-Multi-source analysis combining weather, connectivity, and satellite nightlight data to study infrastructure resilience.
+Co-authored peer-reviewed research investigating the relationship between extreme weather events and infrastructure resilience using data-driven analysis.
 
-**3 integrated datasets** · ETL pipelines · Geospatial analysis · Peer-reviewed research
-
-[Repository](YOUR_REPOSITORY_LINK) · [Publication](YOUR_PUBLICATION_LINK)
+[ResearchGate](https://www.researchgate.net/publication/395813105_Assessing_the_Impact_of_Extreme_Weather_on_Infrastructure_Resilience)
 
 ---
 
