@@ -45,59 +45,6 @@ Currently interested in **distributed systems, scalable data processing, numeric
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
 
 ---
-
-## `SELECTED WORK`
-
-### Energy Analytics with dbt
-
-**PostgreSQL · dbt · Python · Docker · Metabase**
-
-Production-style analytics engineering pipeline built around synthetic Italian electricity-demand data.
-
-`raw → staging → intermediate → marts`
-
-**19 automated tests** · Star schema · CI/CD · Data quality · dbt lineage · BI dashboard
-
-[Repository](https://github.com/SaifEKhaled/energy-analytics-dbt) · [Live Docs](https://saifekhaled.github.io/energy-analytics-dbt/)
-
----
-
-### AstraLog-HPC
-
-**Python · Apache Kafka · SLURM · Singularity/Apptainer · Docker**
-
-Distributed satellite telemetry processing system designed for HPC environments.
-
-Streaming ingestion → parallel analyzers → priority-based alarm processing → HPC deployment.
-
-**Deployed and tested on the CINECA Galileo100 supercomputer using SLURM.**
-
-[Repository](https://github.com/SaifEKhaled/AstraLog-HPC)
-
----
-
-### Numerical Methods for PDEs
-
-**Numerical Computing · PDEs · Scientific Computing**
-
-Computational work focused on numerical methods for solving and analyzing partial differential equations, with emphasis on accuracy, stability, and computational performance.
-
-[Repository](YOUR_NMPDE_REPOSITORY_LINK)
-
----
-
-### Parallel FEM Solver
-
-**C++ · MPI · OpenMP · deal.II · Trilinos**
-
-Parallel finite-element solver for the **2D acoustic wave equation** with multiple time-integration schemes and MPI-parallel sparse linear algebra.
-
-**89.7% parallel efficiency** · **2.71× speedup** · convergence & CFL analysis
-
-[Repository](https://github.com/SaifEKhaled/ParallelProgrammingChallenge2HPC)
-
----
-
 ## `PUBLICATION`
 
 **Assessing the Impact of Extreme Weather on Infrastructure Resilience**
@@ -115,12 +62,6 @@ Politecnico di Milano · 2025–2027
 
 **BSc Computer Science — Big Data**
 Nile University · 2021–2025 · **3.82/4 · Highest Honors**
-
----
-
-## `CURRENTLY EXPLORING`
-
-`Distributed Systems` · `Parallel Algorithms` · `Scientific Computing` · `Data Engineering` · `Numerical Methods` · `Performance Optimization`
 
 ---
 
