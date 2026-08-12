@@ -68,5 +68,5 @@ Nile University · 2021–2025 · **3.82/4 · Highest Honors**
 ## `CONTACT`
 
 📍 Milan, Italy
-✉️ [saifabdelmohsen@outlook.com](mailto:saifabdelmohsen@outlook.com)
+✉️ [saifabdelmohsen@outlook.com](mailto:saifekhaled15@gmail.com)
 🔗 [LinkedIn - Saifeldeen Khaled](https://www.linkedin.com/in/saifeldenkhaled/)
