@@ -37,7 +37,9 @@ WAL with crash recovery, Gorilla-compressed columnar segments (1.84 bytes/point 
 telemetry), compaction, retention; tested under ASan, UBSan and TSan. *(with a friend; I own the storage engine)*
 
 **[energy-analytics-dbt](https://github.com/SaifEKhaled/energy-analytics-dbt)**: dbt +
-Postgres analytics project with data tests, CI, hosted docs and a Metabase dashboard.
+PostgreSQL ELT on real Italian grid data (ENTSO-E): six bidding zones, 2015-2020, load,
+forecasts, prices, solar and wind. Star schema, incremental model, contracts, 37 data tests
+that caught real source errors, CI from the raw download, hosted docs.
 
 ---
 
