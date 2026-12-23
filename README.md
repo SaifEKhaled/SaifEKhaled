@@ -10,6 +10,29 @@ Currently interested in **distributed systems, scalable data processing, numeric
 
 ---
 
+## `PROJECTS`
+
+**[wavegpu](https://github.com/SaifEKhaled/wavegpu)**: GPU wave propagation and seismic imaging (C++17, CUDA, MPI).
+Seven CUDA stencil kernels, the fastest at 98% of DRAM bandwidth; fp16 storage at 1.7x
+that; MPI domain decomposition bit-identical to one process; CPML boundaries; reverse-time
+migration of Marmousi with shots spread over ranks/GPUs; SLURM scripts.
+
+**[hpc-energy](https://github.com/SaifEKhaled/hpc-energy)**: ELT pipeline and analytics on
+real supercomputer power data (Python, DuckDB, dbt, Airflow, Postgres, LightGBM).
+231k jobs and 65M power samples from Marconi100; models that predict a job's power and
+runtime at submission; a power-capped scheduler replay where the predictions cut queue
+waits 36x, and another 2.5x through backfill.
+
+**[pulse](https://github.com/SaifEKhaled/pulse)**: time-series storage engine for HPC
+cluster telemetry, built from scratch in C++20, with jobs as first-class citizens.
+WAL with crash recovery, Gorilla-compressed columnar segments (1.84 bytes/point on real
+telemetry), compaction, retention; tested under ASan, UBSan and TSan. *(with a friend; I own the storage engine)*
+
+**[energy-analytics-dbt](https://github.com/SaifEKhaled/energy-analytics-dbt)**: dbt +
+Postgres analytics project with data tests, CI, hosted docs and a Metabase dashboard.
+
+---
+
 ## `TECH STACK`
 
 **Languages**
@@ -17,6 +40,7 @@ Currently interested in **distributed systems, scalable data processing, numeric
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square\&logo=nvidia\&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square\&logo=postgresql\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
 
@@ -27,6 +51,7 @@ Currently interested in **distributed systems, scalable data processing, numeric
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square\&logo=apacheairflow\&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square\&logo=dbt\&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square\&logo=duckdb\&logoColor=black)
 
 **HPC & Scientific Computing**
 
