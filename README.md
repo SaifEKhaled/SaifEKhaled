@@ -8,6 +8,8 @@ I build systems at the intersection of **data engineering and high-performance c
 
 Currently interested in **distributed systems, scalable data processing, numerical computing, and performance optimization**.
 
+Open to HPC and data engineering roles and internships (EU, UK, remote).
+
 ---
 
 ## `PROJECTS`
@@ -22,6 +24,12 @@ real supercomputer power data (Python, DuckDB, dbt, Airflow, Postgres, LightGBM)
 231k jobs and 65M power samples from Marconi100; models that predict a job's power and
 runtime at submission; a power-capped scheduler replay where the predictions cut queue
 waits 36x, and another 2.5x through backfill.
+
+**[hpc-telemetry-streaming](https://github.com/SaifEKhaled/hpc-telemetry-streaming)**: exactly-once
+streaming of cluster power telemetry (Kafka, Spark Structured Streaming, Postgres, Parquet).
+A real week of Marconi100 data (3.7M samples) replayed with late, duplicate and malformed
+messages; watermarking, dedupe, dead letters, power-cap alerts; a CI test kills the stream
+mid-run and checks every number against a batch recompute after the restart.
 
 **[pulse](https://github.com/SaifEKhaled/pulse)**: time-series storage engine for HPC
 cluster telemetry, built from scratch in C++20, with jobs as first-class citizens.
@@ -74,7 +82,7 @@ Postgres analytics project with data tests, CI, hosted docs and a Metabase dashb
 
 **Assessing the Impact of Extreme Weather on Infrastructure Resilience**
 
-Co-authored peer-reviewed research investigating the relationship between extreme weather events and infrastructure resilience using data-driven analysis.
+First-author peer-reviewed research investigating the relationship between extreme weather events and infrastructure resilience using data-driven analysis.
 
 [ResearchGate](https://www.researchgate.net/publication/395813105_Assessing_the_Impact_of_Extreme_Weather_on_Infrastructure_Resilience)
 
