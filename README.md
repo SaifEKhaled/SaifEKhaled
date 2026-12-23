@@ -12,37 +12,6 @@ Open to HPC and data engineering roles and internships (EU, UK, remote).
 
 ---
 
-## `PROJECTS`
-
-**[wavegpu](https://github.com/SaifEKhaled/wavegpu)**: GPU wave propagation and seismic imaging (C++17, CUDA, MPI).
-Seven CUDA stencil kernels, the fastest at 98% of DRAM bandwidth; fp16 storage at 1.7x
-that; MPI domain decomposition bit-identical to one process; CPML boundaries; reverse-time
-migration of Marmousi with shots spread over ranks/GPUs; SLURM scripts.
-
-**[hpc-energy](https://github.com/SaifEKhaled/hpc-energy)**: ELT pipeline and analytics on
-real supercomputer power data (Python, DuckDB, dbt, Airflow, Postgres, LightGBM).
-231k jobs and 65M power samples from Marconi100; models that predict a job's power and
-runtime at submission; a power-capped scheduler replay where the predictions cut queue
-waits 36x, and another 2.5x through backfill.
-
-**[hpc-telemetry-streaming](https://github.com/SaifEKhaled/hpc-telemetry-streaming)**: exactly-once
-streaming of cluster power telemetry (Kafka, Spark Structured Streaming, Postgres, Parquet).
-A real week of Marconi100 data (3.7M samples) replayed with late, duplicate and malformed
-messages; watermarking, dedupe, dead letters, power-cap alerts; a CI test kills the stream
-mid-run and checks every number against a batch recompute after the restart.
-
-**[pulse](https://github.com/SaifEKhaled/pulse)**: time-series storage engine for HPC
-cluster telemetry, built from scratch in C++20, with jobs as first-class citizens.
-WAL with crash recovery, Gorilla-compressed columnar segments (1.84 bytes/point on real
-telemetry), compaction, retention; tested under ASan, UBSan and TSan. *(with a friend; I own the storage engine)*
-
-**[energy-analytics-dbt](https://github.com/SaifEKhaled/energy-analytics-dbt)**: dbt +
-PostgreSQL ELT on real Italian grid data (ENTSO-E): six bidding zones, 2015-2020, load,
-forecasts, prices, solar and wind. Star schema, incremental model, contracts, 37 data tests
-that caught real source errors, CI from the raw download, hosted docs.
-
----
-
 ## `TECH STACK`
 
 **Languages**
@@ -78,6 +47,37 @@ that caught real source errors, CI from the raw download, hosted docs.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+
+---
+
+## `PROJECTS`
+
+**[wavegpu](https://github.com/SaifEKhaled/wavegpu)**: GPU wave propagation and seismic imaging (C++17, CUDA, MPI).
+Seven CUDA stencil kernels, the fastest at 98% of DRAM bandwidth; fp16 storage at 1.7x
+that; MPI domain decomposition bit-identical to one process; CPML boundaries; reverse-time
+migration of Marmousi with shots spread over ranks/GPUs; SLURM scripts.
+
+**[hpc-energy](https://github.com/SaifEKhaled/hpc-energy)**: ELT pipeline and analytics on
+real supercomputer power data (Python, DuckDB, dbt, Airflow, Postgres, LightGBM).
+231k jobs and 65M power samples from Marconi100; models that predict a job's power and
+runtime at submission; a power-capped scheduler replay where the predictions cut queue
+waits 36x, and another 2.5x through backfill.
+
+**[hpc-telemetry-streaming](https://github.com/SaifEKhaled/hpc-telemetry-streaming)**: exactly-once
+streaming of cluster power telemetry (Kafka, Spark Structured Streaming, Postgres, Parquet).
+A real week of Marconi100 data (3.7M samples) replayed with late, duplicate and malformed
+messages; watermarking, dedupe, dead letters, power-cap alerts; a CI test kills the stream
+mid-run and checks every number against a batch recompute after the restart.
+
+**[pulse](https://github.com/SaifEKhaled/pulse)**: time-series storage engine for HPC
+cluster telemetry, built from scratch in C++20, with jobs as first-class citizens.
+WAL with crash recovery, Gorilla-compressed columnar segments (1.84 bytes/point on real
+telemetry), compaction, retention; tested under ASan, UBSan and TSan. *(with a friend; I own the storage engine)*
+
+**[energy-analytics-dbt](https://github.com/SaifEKhaled/energy-analytics-dbt)**: dbt +
+PostgreSQL ELT on real Italian grid data (ENTSO-E): six bidding zones, 2015-2020, load,
+forecasts, prices, solar and wind. Star schema, incremental model, contracts, 37 data tests
+that caught real source errors, CI from the raw download, hosted docs.
 
 ---
 ## `PUBLICATION`
