@@ -69,11 +69,6 @@ A real week of Marconi100 data (3.7M samples) replayed with late, duplicate and 
 messages; watermarking, dedupe, dead letters, power-cap alerts; a CI test kills the stream
 mid-run and checks every number against a batch recompute after the restart.
 
-**[pulse](https://github.com/SaifEKhaled/pulse)**: time-series storage engine for HPC
-cluster telemetry, built from scratch in C++20, with jobs as first-class citizens.
-WAL with crash recovery, Gorilla-compressed columnar segments (1.84 bytes/point on real
-telemetry), compaction, retention; tested under ASan, UBSan and TSan. *(with a friend; I own the storage engine)*
-
 **[energy-analytics-dbt](https://github.com/SaifEKhaled/energy-analytics-dbt)**: dbt +
 PostgreSQL ELT on real Italian grid data (ENTSO-E): six bidding zones, 2015-2020, load,
 forecasts, prices, solar and wind. Star schema, incremental model, contracts, 37 data tests
