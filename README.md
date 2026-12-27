@@ -7,6 +7,7 @@ MSc student in **High Performance Computing Engineering @ Politecnico di Milano*
 I build systems at the intersection of **data engineering and high-performance computing** — from distributed data pipelines and streaming systems to numerical and parallel scientific applications.
 
 Currently interested in **distributed systems, scalable data processing, numerical computing, and performance optimization**.
+
 ---
 
 ## `TECH STACK`
